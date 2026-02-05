@@ -1,0 +1,34 @@
+# Backup folders
+Backup_*/
+Backups/
+
+# Word document folders
+Sunterra Procedure (NEW)/
+Sunterra Procedure (original)/
+
+# Temporary files
+__pycache__/
+*.pyc
+.DS_Store
+temp_images/
+extracted_debug/
+
+# Word temp files
+~$*
+
+# Document files
+*.docx
+
+# Image files (non-code)
+*.png
+*.jpeg
+*.jpg
+i.png
+i2.png
+sunterra_logo.png
+sunterra_logo_1.png
+Reference_Logos/
+Reference_Signatures/
+
+# Markdown docs
+*.md
